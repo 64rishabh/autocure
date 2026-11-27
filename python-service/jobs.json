@@ -1,0 +1,4942 @@
+{
+  "eeee51c8-e82b-4770-9c48-5ac6a12182d5": {
+    "status": "FAILED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1",
+      "branch": "COSMO_NIBBLERS_UTKARSH_KUAMAR_AI_Fix",
+      "total_failures": 1,
+      "total_fixes": 0,
+      "iterations_used": 3,
+      "status": "FAILED",
+      "time_taken_seconds": 6.27,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [],
+      "all_fixes": [],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "/app/src/utils.py:SYNTAX"
+      ],
+      "error": "Healing loop detected oscillation \u2014 same failures recurring: /app/src/utils.py:SYNTAX. Applied 0 fix(es) before stopping.",
+      "deployment_url": null,
+      "git_push_status": null
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1",
+    "team_name": "cosmo nibblers",
+    "leader_name": "utkarsh kuamar",
+    "created_at": 1771537640.3420491,
+    "logs": [
+      {
+        "ts": 1771537640.3510623,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1771537640.353366,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1"
+      },
+      {
+        "ts": 1771537641.997684,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1771537641.9976943,
+        "level": "info",
+        "message": "Creating branch: COSMO_NIBBLERS_UTKARSH_KUAMAR_AI_Fix"
+      },
+      {
+        "ts": 1771537642.0033538,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMO_NIBBLERS_UTKARSH_KUAMAR_AI_Fix' created"
+      },
+      {
+        "ts": 1771537642.003357,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1771537642.0035994,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1771537642.0036025,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1771537642.0039651,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1771537642.0039678,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1771537642.003971,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771537642.0040412,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771537643.60607,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771537643.8646657,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771537643.8646684,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771537644.2315516,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771537644.2316859,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771537644.23169,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771537644.2317383,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771537645.2197568,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771537645.313306,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771537645.313308,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771537645.4863832,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771537645.486467,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771537645.486469,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771537645.486507,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771537646.3647897,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771537646.4517398,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771537646.451742,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771537646.6157496,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771537646.615846,
+        "level": "info",
+        "message": "Monitor: OSCILLATING"
+      },
+      {
+        "ts": 1771537646.6171582,
+        "level": "info",
+        "message": "Pipeline finished with status: FAILED"
+      }
+    ]
+  },
+  "76427086-3fa3-4d51-a477-5d98b28bf4c2": {
+    "status": "FAILED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1",
+      "branch": "COSMO_NIBBLERS_UTKARSH_KUMAR_AI_Fix",
+      "total_failures": 1,
+      "total_fixes": 0,
+      "iterations_used": 3,
+      "status": "FAILED",
+      "time_taken_seconds": 7.15,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [],
+      "all_fixes": [],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "/app/src/utils.py:SYNTAX"
+      ],
+      "error": "Healing loop detected oscillation \u2014 same failures recurring: /app/src/utils.py:SYNTAX. Applied 0 fix(es) before stopping.",
+      "deployment_url": null,
+      "git_push_status": null
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1",
+    "team_name": "cosmo nibblers",
+    "leader_name": "utkarsh kumar",
+    "created_at": 1771537915.7088397,
+    "logs": [
+      {
+        "ts": 1771537915.724773,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1771537915.7277482,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1"
+      },
+      {
+        "ts": 1771537916.7145867,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1771537916.7145941,
+        "level": "info",
+        "message": "Creating branch: COSMO_NIBBLERS_UTKARSH_KUMAR_AI_Fix"
+      },
+      {
+        "ts": 1771537916.7229407,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMO_NIBBLERS_UTKARSH_KUMAR_AI_Fix' created"
+      },
+      {
+        "ts": 1771537916.722952,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1771537916.7237046,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1771537916.7237105,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1771537916.7248733,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1771537916.7248821,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1771537916.7248945,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771537916.7250156,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771537918.71902,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771537918.918822,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771537918.9188378,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771537919.0606575,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771537919.0607932,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771537919.0607984,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771537919.060892,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771537920.6772883,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771537920.7908962,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771537920.7909005,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771537920.9570768,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771537920.9572687,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771537920.9572713,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771537920.957319,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771537922.6208513,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771537922.6967046,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771537922.6967216,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771537922.868748,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771537922.8688786,
+        "level": "info",
+        "message": "Monitor: OSCILLATING"
+      },
+      {
+        "ts": 1771537922.8713417,
+        "level": "info",
+        "message": "Pipeline finished with status: FAILED"
+      }
+    ]
+  },
+  "57712a1d-a2df-43ea-b657-5bbb52274b31": {
+    "status": "FAILED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1",
+      "branch": "COSMO_NIBBLERS_UTKARSH_KUMAR__AI_Fix",
+      "total_failures": 1,
+      "total_fixes": 0,
+      "iterations_used": 3,
+      "status": "FAILED",
+      "time_taken_seconds": 7.65,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [],
+      "all_fixes": [],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "/app/src/utils.py:SYNTAX"
+      ],
+      "error": "Healing loop detected oscillation \u2014 same failures recurring: /app/src/utils.py:SYNTAX. Applied 0 fix(es) before stopping.",
+      "deployment_url": null,
+      "git_push_status": null
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1",
+    "team_name": "cosmo nibblers",
+    "leader_name": "utkarsh kumar ",
+    "created_at": 1771537997.9405386,
+    "logs": [
+      {
+        "ts": 1771537997.9445808,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1771537997.9451299,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1"
+      },
+      {
+        "ts": 1771537998.9635541,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1771537998.9635613,
+        "level": "info",
+        "message": "Creating branch: COSMO_NIBBLERS_UTKARSH_KUMAR__AI_Fix"
+      },
+      {
+        "ts": 1771537998.9703116,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMO_NIBBLERS_UTKARSH_KUMAR__AI_Fix' created"
+      },
+      {
+        "ts": 1771537998.9703186,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1771537998.9707,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1771537998.9707048,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1771537998.9715273,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1771537998.971538,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1771537998.9715424,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771537998.9716392,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771538001.0202053,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771538001.4116104,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771538001.4116137,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771538001.5487373,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771538001.5489392,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771538001.5489478,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771538001.5490165,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771538003.349349,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771538003.4406002,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771538003.440603,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771538003.6216516,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771538003.6218162,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771538003.6218212,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771538003.6219,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771538005.3082743,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771538005.4324267,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771538005.4324298,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771538005.5964458,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1771538005.5965333,
+        "level": "info",
+        "message": "Monitor: OSCILLATING"
+      },
+      {
+        "ts": 1771538005.5983875,
+        "level": "info",
+        "message": "Pipeline finished with status: FAILED"
+      }
+    ]
+  },
+  "9a09651e-651b-443e-9a8d-3a7871364c7a": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1",
+      "branch": "COSMO_NIBBLERS_UTKARSH_KUMAR__AI_Fix",
+      "total_failures": 0,
+      "total_fixes": 4,
+      "iterations_used": 4,
+      "status": "PASSED",
+      "time_taken_seconds": 69.58,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add colon",
+          "explanation": "Added a colon after the function parameters in the 'calculate_area' definition to resolve a syntax error.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Indented the 'return False' statement on line 3 to be part of the 'if' block, resolving the IndentationError.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted user_id to a string using str() before calling the .upper() method, as user_id can be an integer.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean",
+          "explanation": "Added a return True statement in validate_age for valid ages to ensure a boolean is always returned, resolving the AssertionError.",
+          "status": "Fixed",
+          "iteration": 3
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add colon",
+          "explanation": "Added a colon after the function parameters in the 'calculate_area' definition to resolve a syntax error.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Indented the 'return False' statement on line 3 to be part of the 'if' block, resolving the IndentationError.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted user_id to a string using str() before calling the .upper() method, as user_id can be an integer.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean",
+          "explanation": "Added a return True statement in validate_age for valid ages to ensure a boolean is always returned, resolving the AssertionError.",
+          "status": "Fixed",
+          "iteration": 3
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:INDENTATION"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 1,
+          "failure_count": 2,
+          "fix_count": 2,
+          "failure_signatures": [
+            "src/validator.py:TYPE_ERROR",
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 4,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [],
+      "error": null,
+      "deployment_url": "Failed: Command '['docker', 'build', '-t', 'cicd-deploy-cosmo_nibblers_utkarsh_kumar__ai_fix', '.']' returned non-zero exit status 1.",
+      "git_push_status": "Success (Squashed & Pushed)"
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1",
+    "team_name": "cosmo nibblers",
+    "leader_name": "utkarsh kumar ",
+    "created_at": 1771538167.4512768,
+    "logs": [
+      {
+        "ts": 1771538167.45947,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1771538167.460141,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1"
+      },
+      {
+        "ts": 1771538168.456771,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1771538168.4567795,
+        "level": "info",
+        "message": "Creating branch: COSMO_NIBBLERS_UTKARSH_KUMAR__AI_Fix"
+      },
+      {
+        "ts": 1771538168.4647214,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMO_NIBBLERS_UTKARSH_KUMAR__AI_Fix' created"
+      },
+      {
+        "ts": 1771538168.4647267,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1771538168.4650702,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1771538168.465072,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1771538168.465776,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1771538168.4657845,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1771538168.4657927,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771538168.4658878,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771538170.4674585,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771538177.080934,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771538177.0809398,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771538179.0926034,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 1)"
+      },
+      {
+        "ts": 1771538179.0928123,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771538179.0928183,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771538179.0929081,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771538180.8939877,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771538186.3689454,
+        "level": "info",
+        "message": "Found 1 failure(s): INDENTATION"
+      },
+      {
+        "ts": 1771538186.3689547,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771538188.3050697,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 2)"
+      },
+      {
+        "ts": 1771538188.3051808,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771538188.3051832,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771538188.3052156,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771538204.3340557,
+        "level": "info",
+        "message": "Tests failed (exit code 1). Classifying failures..."
+      },
+      {
+        "ts": 1771538213.8676574,
+        "level": "info",
+        "message": "Found 2 failure(s): TYPE_ERROR, LOGIC"
+      },
+      {
+        "ts": 1771538213.8676648,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771538233.913114,
+        "level": "info",
+        "message": "Applied 2 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1771538233.9132905,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771538233.9132955,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 4/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771538233.9134047,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771538235.6154811,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1771538235.6157305,
+        "level": "info",
+        "message": "Pushing fixed code to remote repository..."
+      },
+      {
+        "ts": 1771538235.615764,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1771538235.6274393,
+        "level": "info",
+        "message": "Pushing cleanup commit to remote..."
+      },
+      {
+        "ts": 1771538236.7530837,
+        "level": "info",
+        "message": "Git push: Success (Squashed & Pushed)"
+      },
+      {
+        "ts": 1771538236.7530906,
+        "level": "info",
+        "message": "Attempting deployment..."
+      },
+      {
+        "ts": 1771538237.039191,
+        "level": "warn",
+        "message": "\u26a0 Deployment skipped or failed"
+      },
+      {
+        "ts": 1771538237.043882,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ]
+  },
+  "e0bb3b98-a64c-462c-8670-be9dbc668f60": {
+    "status": "PARTIAL",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1.git",
+      "branch": "AOSIDIFOSF_ABHINAV_AI_Fix",
+      "total_failures": 1,
+      "total_fixes": 3,
+      "iterations_used": 5,
+      "status": "PARTIAL",
+      "time_taken_seconds": 90.66,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - Add colon to function definition",
+          "explanation": "Added a colon after 'radius' in the function definition for 'calculate_area' to resolve the SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3",
+          "explanation": "Indented the 'return False' statement on line 3 to correctly follow the 'if' statement on line 2.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted `user_id` to a string using `str()` before calling `.upper()` to resolve the AttributeError for integer inputs.",
+          "status": "Fixed",
+          "iteration": 3
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - Add colon to function definition",
+          "explanation": "Added a colon after 'radius' in the function definition for 'calculate_area' to resolve the SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3",
+          "explanation": "Indented the 'return False' statement on line 3 to correctly follow the 'if' statement on line 2.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted `user_id` to a string using `str()` before calling `.upper()` to resolve the AttributeError for integer inputs.",
+          "status": "Fixed",
+          "iteration": 3
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:INDENTATION"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 1,
+          "failure_count": 2,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:TYPE_ERROR",
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 4,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "unknown:LOGIC"
+          ]
+        },
+        {
+          "iteration": 5,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "unknown:LOGIC"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "unknown:LOGIC"
+      ],
+      "error": "No progress for 2 consecutive iterations. Applied 3 fix(es) total but 1 failure(s) remain.",
+      "deployment_url": null,
+      "git_push_status": null
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "aosidifosf",
+    "leader_name": "abhinav",
+    "created_at": 1771541601.6196346,
+    "logs": [
+      {
+        "ts": 1771541601.6279817,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1771541601.6292121,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1.git"
+      },
+      {
+        "ts": 1771541602.8814077,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1771541602.8814185,
+        "level": "info",
+        "message": "Creating branch: AOSIDIFOSF_ABHINAV_AI_Fix"
+      },
+      {
+        "ts": 1771541602.8903599,
+        "level": "info",
+        "message": "\u2705 Branch 'AOSIDIFOSF_ABHINAV_AI_Fix' created"
+      },
+      {
+        "ts": 1771541602.8903675,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1771541602.890944,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1771541602.8909483,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1771541602.8917618,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1771541602.8917668,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1771541602.891771,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771541602.8918722,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771541607.8452427,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771541614.6164277,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771541614.6164365,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771541618.0800185,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 1)"
+      },
+      {
+        "ts": 1771541618.08038,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771541618.08039,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771541618.0805979,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771541620.296393,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771541624.3493707,
+        "level": "info",
+        "message": "Found 1 failure(s): INDENTATION"
+      },
+      {
+        "ts": 1771541624.3493767,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771541626.8889713,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 2)"
+      },
+      {
+        "ts": 1771541626.8892515,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771541626.889259,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771541626.88942,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771541650.6994371,
+        "level": "info",
+        "message": "Tests failed (exit code 1). Classifying failures..."
+      },
+      {
+        "ts": 1771541658.7753284,
+        "level": "info",
+        "message": "Found 2 failure(s): TYPE_ERROR, LOGIC"
+      },
+      {
+        "ts": 1771541658.7753341,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771541666.4436479,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1771541666.4438653,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771541666.443872,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 4/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771541666.4439828,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771541689.107702,
+        "level": "info",
+        "message": "Tests failed (exit code 1). Classifying failures..."
+      },
+      {
+        "ts": 1771541689.594462,
+        "level": "info",
+        "message": "Found 1 failure(s): LOGIC"
+      },
+      {
+        "ts": 1771541689.594468,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771541689.5946069,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1771541689.5948362,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771541689.5948446,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 5/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771541689.5949786,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771541691.7800043,
+        "level": "info",
+        "message": "Tests failed (exit code 1). Classifying failures..."
+      },
+      {
+        "ts": 1771541692.2801337,
+        "level": "info",
+        "message": "Found 1 failure(s): LOGIC"
+      },
+      {
+        "ts": 1771541692.2801423,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771541692.2803745,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1771541692.2806382,
+        "level": "info",
+        "message": "Monitor: NO_PROGRESS"
+      },
+      {
+        "ts": 1771541692.2860277,
+        "level": "info",
+        "message": "Pipeline finished with status: PARTIAL"
+      }
+    ]
+  },
+  "e359f6cf-2506-46cd-b82d-f2172da6c8c9": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1.git",
+      "branch": "COSMONIBBLERS_RISHABH_AI_Fix",
+      "total_failures": 0,
+      "total_fixes": 4,
+      "iterations_used": 5,
+      "status": "PASSED",
+      "time_taken_seconds": 104.32,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon",
+          "explanation": "Added a colon (':') after the 'radius' parameter in the 'calculate_area' function definition to resolve a SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Corrected the indentation of the 'return False' statement on line 3 to be inside the 'if' block.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted 'user_id' to a string using str() before calling .upper() to prevent an AttributeError when an integer is passed.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns True for valid ages",
+          "explanation": "Added a return True statement in `validate_age` for cases where age is not less than 0, ensuring it always returns a boolean.",
+          "status": "Fixed",
+          "iteration": 4
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon",
+          "explanation": "Added a colon (':') after the 'radius' parameter in the 'calculate_area' function definition to resolve a SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Corrected the indentation of the 'return False' statement on line 3 to be inside the 'if' block.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted 'user_id' to a string using str() before calling .upper() to prevent an AttributeError when an integer is passed.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns True for valid ages",
+          "explanation": "Added a return True statement in `validate_age` for cases where age is not less than 0, ensuring it always returns a boolean.",
+          "status": "Fixed",
+          "iteration": 4
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:INDENTATION"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 1,
+          "failure_count": 2,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:TYPE_ERROR",
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 4,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 5,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [
+        "src/validator.py:LOGIC"
+      ],
+      "error": null,
+      "deployment_url": "Failed: Command '['docker', 'build', '-t', 'cicd-deploy-cosmonibblers_rishabh_ai_fix', '.']' returned non-zero exit status 1.",
+      "git_push_status": "Success (Squashed & Pushed)"
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "CosmoNibblers",
+    "leader_name": "Rishabh",
+    "created_at": 1771541988.899772,
+    "logs": [
+      {
+        "ts": 1771541988.923761,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1771541988.9258952,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1.git"
+      },
+      {
+        "ts": 1771541990.8265479,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1771541990.8265548,
+        "level": "info",
+        "message": "Creating branch: COSMONIBBLERS_RISHABH_AI_Fix"
+      },
+      {
+        "ts": 1771541990.8395185,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMONIBBLERS_RISHABH_AI_Fix' created"
+      },
+      {
+        "ts": 1771541990.8395252,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1771541990.8400013,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1771541990.8400047,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1771541990.841144,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1771541990.8411515,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1771541990.8411589,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771541990.8413403,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771541995.257739,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771542001.5338123,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1771542001.5338185,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771542004.1196918,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 1)"
+      },
+      {
+        "ts": 1771542004.1198568,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771542004.119862,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771542004.1199403,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771542008.192318,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1771542012.710185,
+        "level": "info",
+        "message": "Found 1 failure(s): INDENTATION"
+      },
+      {
+        "ts": 1771542012.7101924,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771542015.308593,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 2)"
+      },
+      {
+        "ts": 1771542015.3086882,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771542015.308691,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771542015.3087378,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771542017.5020058,
+        "level": "info",
+        "message": "Tests failed (exit code 1). Classifying failures..."
+      },
+      {
+        "ts": 1771542028.2606778,
+        "level": "info",
+        "message": "Found 2 failure(s): TYPE_ERROR, LOGIC"
+      },
+      {
+        "ts": 1771542028.2606852,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771542034.5222065,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1771542034.5223746,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771542034.5223792,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 4/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771542034.5224607,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771542056.8556075,
+        "level": "info",
+        "message": "Tests failed (exit code 1). Classifying failures..."
+      },
+      {
+        "ts": 1771542063.3867426,
+        "level": "info",
+        "message": "Found 1 failure(s): LOGIC"
+      },
+      {
+        "ts": 1771542063.3867495,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1771542066.8069863,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1771542066.8072577,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1771542066.807266,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 5/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1771542066.8073926,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1771542091.3668814,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1771542091.367101,
+        "level": "info",
+        "message": "Pushing fixed code to remote repository..."
+      },
+      {
+        "ts": 1771542091.367218,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1771542091.378832,
+        "level": "info",
+        "message": "Pushing cleanup commit to remote..."
+      },
+      {
+        "ts": 1771542092.9956737,
+        "level": "info",
+        "message": "Git push: Success (Squashed & Pushed)"
+      },
+      {
+        "ts": 1771542092.995681,
+        "level": "info",
+        "message": "Attempting deployment..."
+      },
+      {
+        "ts": 1771542093.2368758,
+        "level": "warn",
+        "message": "\u26a0 Deployment skipped or failed"
+      },
+      {
+        "ts": 1771542093.2418094,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ]
+  },
+  "217a1d74-f56a-4671-8f36-ff3c03a28de5": {
+    "status": "FAILED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1.git",
+      "branch": "COSMOS_RISHABH_AI_Fix",
+      "total_failures": 1,
+      "total_fixes": 0,
+      "iterations_used": 3,
+      "status": "FAILED",
+      "time_taken_seconds": 106.62,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [],
+      "all_fixes": [],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "/app/src/utils.py:SYNTAX"
+      ],
+      "error": "Healing loop detected oscillation \u2014 same failures recurring: /app/src/utils.py:SYNTAX. Applied 0 fix(es) before stopping.",
+      "deployment_url": null,
+      "git_push_status": null
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1788334103.193761,
+    "logs": [
+      {
+        "ts": 1788334103.1959586,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1788334103.1963806,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1.git"
+      },
+      {
+        "ts": 1788334104.1454673,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1788334104.1454735,
+        "level": "info",
+        "message": "Creating branch: COSMOS_RISHABH_AI_Fix"
+      },
+      {
+        "ts": 1788334104.149142,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMOS_RISHABH_AI_Fix' created"
+      },
+      {
+        "ts": 1788334104.149145,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1788334104.1493554,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1788334104.1493578,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1788334104.1496606,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1788334104.1496627,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1788334104.1496649,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788334104.1497006,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788334121.7752361,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788334134.8264134,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788334134.8264155,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788334148.8741593,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788334148.8742325,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788334148.874235,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788334148.8742616,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788334152.0284417,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788334164.1205983,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788334164.1206002,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788334179.1249585,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788334179.1250262,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788334179.1250286,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788334179.125056,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788334181.8134959,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788334194.139649,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788334194.1396508,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788334209.814555,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788334209.814619,
+        "level": "info",
+        "message": "Monitor: OSCILLATING"
+      },
+      {
+        "ts": 1788334209.8154833,
+        "level": "info",
+        "message": "Pipeline finished with status: FAILED"
+      }
+    ]
+  },
+  "b7a3d063-3b5b-40ed-ad9e-daeb77e42e8d": {
+    "status": "FAILED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1.git",
+      "branch": "COSMOS_RISHABH_AI_Fix",
+      "total_failures": 1,
+      "total_fixes": 0,
+      "iterations_used": 3,
+      "status": "FAILED",
+      "time_taken_seconds": 10.2,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [],
+      "all_fixes": [],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "/app/src/utils.py:SYNTAX"
+      ],
+      "error": "Healing loop detected oscillation \u2014 same failures recurring: /app/src/utils.py:SYNTAX. Applied 0 fix(es) before stopping.",
+      "deployment_url": null,
+      "git_push_status": null
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1788334952.4335742,
+    "logs": [
+      {
+        "ts": 1788334952.4360316,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1788334952.436521,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1.git"
+      },
+      {
+        "ts": 1788334953.420067,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1788334953.420072,
+        "level": "info",
+        "message": "Creating branch: COSMOS_RISHABH_AI_Fix"
+      },
+      {
+        "ts": 1788334953.4235318,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMOS_RISHABH_AI_Fix' created"
+      },
+      {
+        "ts": 1788334953.423534,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1788334953.4236348,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1788334953.4236355,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1788334953.423904,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1788334953.4239063,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1788334953.4239078,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788334953.4239395,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788334956.9898496,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788334956.9928463,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788334956.9928482,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788334956.9928858,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788334956.9929633,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788334956.9929662,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788334956.9929998,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788334959.7904837,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788334959.7908363,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788334959.790837,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788334959.7908678,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788334959.7909243,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788334959.790926,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788334959.790955,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788334962.6315982,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788334962.6319463,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788334962.6319473,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788334962.6319737,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788334962.6320398,
+        "level": "info",
+        "message": "Monitor: OSCILLATING"
+      },
+      {
+        "ts": 1788334962.632767,
+        "level": "info",
+        "message": "Pipeline finished with status: FAILED"
+      }
+    ]
+  },
+  "f5ba481a-dd5f-4dcc-9175-e71974b8a082": {
+    "status": "FAILED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1.git",
+      "branch": "COSMOS_RISHABH_AI_Fix",
+      "total_failures": 1,
+      "total_fixes": 0,
+      "iterations_used": 3,
+      "status": "FAILED",
+      "time_taken_seconds": 62.5,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [],
+      "all_fixes": [],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 0,
+          "failure_signatures": [
+            "/app/src/utils.py:SYNTAX"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "/app/src/utils.py:SYNTAX"
+      ],
+      "error": "Healing loop detected oscillation \u2014 same failures recurring: /app/src/utils.py:SYNTAX. Applied 0 fix(es) before stopping.",
+      "deployment_url": null,
+      "git_push_status": null
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1788335174.1489735,
+    "logs": [
+      {
+        "ts": 1788335174.1512663,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1788335174.1516864,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1.git"
+      },
+      {
+        "ts": 1788335175.1381125,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1788335175.1381192,
+        "level": "info",
+        "message": "Creating branch: COSMOS_RISHABH_AI_Fix"
+      },
+      {
+        "ts": 1788335175.1414998,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMOS_RISHABH_AI_Fix' created"
+      },
+      {
+        "ts": 1788335175.1415033,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1788335175.1416285,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1788335175.1416297,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1788335175.1419048,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1788335175.141907,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1788335175.1419082,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788335175.1419425,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788335178.418088,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788335187.4569156,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788335187.456918,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788335196.586877,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788335196.5869374,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788335196.586939,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788335196.5869656,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788335199.3335981,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788335207.4977083,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788335207.49771,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788335216.626908,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788335216.62697,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788335216.626972,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788335216.6269984,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788335219.3610995,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788335227.5203524,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788335227.5203545,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788335236.6554985,
+        "level": "info",
+        "message": "Applied 0 fix(es) this iteration (cumulative: 0)"
+      },
+      {
+        "ts": 1788335236.6555676,
+        "level": "info",
+        "message": "Monitor: OSCILLATING"
+      },
+      {
+        "ts": 1788335236.656358,
+        "level": "info",
+        "message": "Pipeline finished with status: FAILED"
+      }
+    ]
+  },
+  "62c68897-b020-4440-8200-4c5667a277f0": {
+    "status": "QUEUED",
+    "result": null,
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1788335753.4068177
+  },
+  "41a979d8-e35c-4b9c-8a7c-063ad1c16aa8": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1.git",
+      "branch": "COSMOS_RISHABH_AI_Fix",
+      "total_failures": 0,
+      "total_fixes": 4,
+      "iterations_used": 4,
+      "status": "PASSED",
+      "time_taken_seconds": 130.2,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon",
+          "explanation": "Added a colon after the function parameters in the `calculate_area` definition on line 4 to resolve a `SyntaxError`.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Corrected the indentation of the 'return False' statement to be an indented block under the 'if' statement.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string before calling .upper()",
+          "explanation": "Converted user_id to a string using str() before calling the .upper() method to resolve the AttributeError for int objects.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean",
+          "explanation": "Added a return True statement to the validate_age function for valid age inputs, ensuring it always returns a boolean.",
+          "status": "Fixed",
+          "iteration": 3
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon",
+          "explanation": "Added a colon after the function parameters in the `calculate_area` definition on line 4 to resolve a `SyntaxError`.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Corrected the indentation of the 'return False' statement to be an indented block under the 'if' statement.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string before calling .upper()",
+          "explanation": "Converted user_id to a string using str() before calling the .upper() method to resolve the AttributeError for int objects.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean",
+          "explanation": "Added a return True statement to the validate_age function for valid age inputs, ensuring it always returns a boolean.",
+          "status": "Fixed",
+          "iteration": 3
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:INDENTATION"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 1,
+          "failure_count": 2,
+          "fix_count": 2,
+          "failure_signatures": [
+            "src/validator.py:TYPE_ERROR",
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 4,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [],
+      "error": null,
+      "deployment_url": "http://localhost:9826",
+      "git_push_status": "Failed (No Auth): remote: Permission to ukg1911/test-repo-level-1.git denied to 64rishabh.\nfatal: unable to access 'ht..."
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1788335962.0010934,
+    "logs": [
+      {
+        "ts": 1788335962.003501,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1788335962.003895,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1.git"
+      },
+      {
+        "ts": 1788335962.942469,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1788335962.9424736,
+        "level": "info",
+        "message": "Creating branch: COSMOS_RISHABH_AI_Fix"
+      },
+      {
+        "ts": 1788335962.9456213,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMOS_RISHABH_AI_Fix' created"
+      },
+      {
+        "ts": 1788335962.9456227,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1788335962.945719,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1788335962.9457197,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1788335962.9459646,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1788335962.945966,
+        "level": "info",
+        "message": "Starting healing loop (max 5 iterations)..."
+      },
+      {
+        "ts": 1788335962.945968,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788335962.9459984,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788335966.1802745,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788335970.8101673,
+        "level": "info",
+        "message": "Found 1 failure(s): SYNTAX"
+      },
+      {
+        "ts": 1788335970.8101697,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788335973.6132157,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 1)"
+      },
+      {
+        "ts": 1788335973.613283,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788335973.6132848,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788335973.6133106,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788335985.5301414,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1788335990.7939434,
+        "level": "info",
+        "message": "Found 1 failure(s): INDENTATION"
+      },
+      {
+        "ts": 1788335990.7939456,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788335993.091581,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 2)"
+      },
+      {
+        "ts": 1788335993.0916498,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788335993.091652,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788335993.0916767,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788336004.6676524,
+        "level": "info",
+        "message": "Tests failed (exit code 1). Classifying failures..."
+      },
+      {
+        "ts": 1788336062.1207461,
+        "level": "info",
+        "message": "Found 2 failure(s): TYPE_ERROR, LOGIC"
+      },
+      {
+        "ts": 1788336062.1207488,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1788336072.9543815,
+        "level": "info",
+        "message": "Applied 2 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1788336072.9545355,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1788336072.9545379,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 4/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1788336072.9545653,
+        "level": "info",
+        "message": "Running tests in Docker container..."
+      },
+      {
+        "ts": 1788336085.4492826,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1788336085.4493873,
+        "level": "info",
+        "message": "Pushing fixed code to remote repository..."
+      },
+      {
+        "ts": 1788336086.0722017,
+        "level": "info",
+        "message": "Git push: Failed (No Auth): remote: Permission to ukg1911/test-repo-level-1.git denied to 64rishabh.\nfatal: unable to access 'ht..."
+      },
+      {
+        "ts": 1788336086.072204,
+        "level": "info",
+        "message": "Attempting deployment..."
+      },
+      {
+        "ts": 1788336092.2076347,
+        "level": "info",
+        "message": "\u2705 Deployed at http://localhost:9826"
+      },
+      {
+        "ts": 1788336092.2087183,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ]
+  },
+  "6c7e9ec2-35c2-4b43-85cd-45da84614f2b": {
+    "status": "QUEUED",
+    "result": null,
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1792692034.980358
+  },
+  "1dc9723d-4086-431a-a8cb-3e74ed42ae14": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/ukg1911/test-repo-level-1.git",
+      "branch": "COSMOS_RISHABH_AI_Fix_sx7eueu",
+      "total_failures": 0,
+      "total_fixes": 4,
+      "iterations_used": 3,
+      "status": "PASSED",
+      "time_taken_seconds": 82.43,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon to function definition",
+          "explanation": "Added a colon after the function parameters in the `calculate_area` function definition to resolve a SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION in src/validator.py on line 3",
+          "explanation": "Corrected the indentation of the `return False` statement to be inside the `if` block in `validate_age` function.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted `user_id` to a string using `str()` before calling the `upper()` method to resolve the `AttributeError`.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean",
+          "explanation": "Added a return True statement to the validate_age function to ensure it always returns a boolean value.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon to function definition",
+          "explanation": "Added a colon after the function parameters in the `calculate_area` function definition to resolve a SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION in src/validator.py on line 3",
+          "explanation": "Corrected the indentation of the `return False` statement to be inside the `if` block in `validate_age` function.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - convert user_id to string",
+          "explanation": "Converted `user_id` to a string using `str()` before calling the `upper()` method to resolve the `AttributeError`.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean",
+          "explanation": "Added a return True statement to the validate_age function to ensure it always returns a boolean value.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 3,
+          "fix_count": 3,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX",
+            "src/validator.py:INDENTATION",
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [],
+      "error": null,
+      "deployment_url": null,
+      "git_push_status": "Failed (PAT Push): auth_github_com_url() missing 1 required positional argument: 'token'",
+      "repo_owner": "ukg1911",
+      "repo_name": "test-repo-level-1",
+      "repo_private": false,
+      "default_branch": "main",
+      "pr_url": null,
+      "pr_number": null,
+      "pr_state": null,
+      "pr_title": null,
+      "pr_status": "failed: push did not succeed (Failed (PAT Push): auth_github_com_url() missing 1 required positional argument: 'token')"
+    },
+    "repo_url": "https://github.com/ukg1911/test-repo-level-1.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1792692467.9933472,
+    "logs": [
+      {
+        "ts": 1792692468.0008397,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1792692468.8943734,
+        "level": "info",
+        "message": "\u2705 GitHub token valid (user: 64rishabh) \u2014 repo public, default branch: main"
+      },
+      {
+        "ts": 1792692468.8950317,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/ukg1911/test-repo-level-1.git"
+      },
+      {
+        "ts": 1792692469.874521,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1792692469.8745317,
+        "level": "info",
+        "message": "Creating branch: COSMOS_RISHABH_AI_Fix_sx7eueu"
+      },
+      {
+        "ts": 1792692469.8865035,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMOS_RISHABH_AI_Fix_sx7eueu' created"
+      },
+      {
+        "ts": 1792692469.8865097,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1792692469.8869648,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1792692469.8869686,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1792692469.887868,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1792692469.8878727,
+        "level": "info",
+        "message": "Running the repository's test suite (initial pass)..."
+      },
+      {
+        "ts": 1792692476.4387288,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1792692483.3243346,
+        "level": "info",
+        "message": "Found 1 test failure(s)."
+      },
+      {
+        "ts": 1792692483.324342,
+        "level": "info",
+        "message": "Reviewing source code for bugs (LLM static review)..."
+      },
+      {
+        "ts": 1792692495.0892425,
+        "level": "info",
+        "message": "\ud83d\udd0d LLM review found 3 suspected bug(s)."
+      },
+      {
+        "ts": 1792692495.089273,
+        "level": "info",
+        "message": "Worklist: 3 bug(s) to fix."
+      },
+      {
+        "ts": 1792692495.08928,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792692495.0894442,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792692505.5072515,
+        "level": "info",
+        "message": "Applied 3 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1792692505.5076444,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792692505.5076551,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792692505.507845,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792692521.7079842,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792692530.2643332,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792692534.4317582,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1792692534.4323022,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792692534.4323132,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792692534.4324362,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792692550.4279482,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1792692550.4281275,
+        "level": "info",
+        "message": "Pushing fixes to GitHub..."
+      },
+      {
+        "ts": 1792692550.428157,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1792692550.4353688,
+        "level": "info",
+        "message": "Git push: Failed (PAT Push): auth_github_com_url() missing 1 required positional argument: 'token'"
+      },
+      {
+        "ts": 1792692550.4353962,
+        "level": "error",
+        "message": "\u274c Skipping PR creation because the push failed."
+      },
+      {
+        "ts": 1792692550.4373298,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ]
+  },
+  "5088e374-e9ec-48f7-8ce4-dccd3e383ff3": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/64rishabh/autocure_test.git",
+      "branch": "COSMOS_RISHABH_AI_Fix_xmtj66c",
+      "total_failures": 0,
+      "total_fixes": 4,
+      "iterations_used": 3,
+      "status": "PASSED",
+      "time_taken_seconds": 93.56,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add colon to function definition",
+          "explanation": "Added a missing colon after 'radius' in the function definition for `calculate_area`.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Corrected the indentation of the `return False` statement to be within the `if` block.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py at line 7",
+          "explanation": "Converted `user_id` to a string before calling `.upper()` to resolve the TypeError, as `user_id` is expected to be an integer.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns True for valid ages",
+          "explanation": "Added a return True statement to the `validate_age` function to explicitly return True for valid ages, resolving the implicit None return issue.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add colon to function definition",
+          "explanation": "Added a missing colon after 'radius' in the function definition for `calculate_area`.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3 - indent return statement",
+          "explanation": "Corrected the indentation of the `return False` statement to be within the `if` block.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py at line 7",
+          "explanation": "Converted `user_id` to a string before calling `.upper()` to resolve the TypeError, as `user_id` is expected to be an integer.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns True for valid ages",
+          "explanation": "Added a return True statement to the `validate_age` function to explicitly return True for valid ages, resolving the implicit None return issue.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 3,
+          "fix_count": 3,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX",
+            "src/validator.py:INDENTATION",
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [],
+      "error": null,
+      "deployment_url": null,
+      "git_push_status": "Failed (PAT Push): auth_github_com_url() missing 1 required positional argument: 'token'",
+      "repo_owner": "64rishabh",
+      "repo_name": "autocure_test",
+      "repo_private": false,
+      "default_branch": "main",
+      "pr_url": null,
+      "pr_number": null,
+      "pr_state": null,
+      "pr_title": null,
+      "pr_status": "failed: push did not succeed (Failed (PAT Push): auth_github_com_url() missing 1 required positional argument: 'token')"
+    },
+    "repo_url": "https://github.com/64rishabh/autocure_test.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1792694758.4943938,
+    "logs": [
+      {
+        "ts": 1792694758.5023065,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1792694759.3055713,
+        "level": "info",
+        "message": "\u2705 GitHub token valid (user: 64rishabh) \u2014 repo public, default branch: main"
+      },
+      {
+        "ts": 1792694759.3060715,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/64rishabh/autocure_test.git"
+      },
+      {
+        "ts": 1792694760.2419255,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1792694760.2419338,
+        "level": "info",
+        "message": "Creating branch: COSMOS_RISHABH_AI_Fix_xmtj66c"
+      },
+      {
+        "ts": 1792694760.2511458,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMOS_RISHABH_AI_Fix_xmtj66c' created"
+      },
+      {
+        "ts": 1792694760.251151,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1792694760.2516623,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1792694760.2516675,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1792694760.2525275,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1792694760.2525313,
+        "level": "info",
+        "message": "Running the repository's test suite (initial pass)..."
+      },
+      {
+        "ts": 1792694766.211473,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1792694772.241222,
+        "level": "info",
+        "message": "Found 1 test failure(s)."
+      },
+      {
+        "ts": 1792694772.2412295,
+        "level": "info",
+        "message": "Reviewing source code for bugs (LLM static review)..."
+      },
+      {
+        "ts": 1792694781.8341064,
+        "level": "info",
+        "message": "\ud83d\udd0d LLM review found 3 suspected bug(s)."
+      },
+      {
+        "ts": 1792694781.8341515,
+        "level": "info",
+        "message": "Worklist: 3 bug(s) to fix."
+      },
+      {
+        "ts": 1792694781.8341608,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792694781.834427,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792694796.2132642,
+        "level": "info",
+        "message": "Applied 3 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1792694796.2134306,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792694796.2134354,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792694796.2135181,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792694813.2846928,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792694824.112019,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792694836.2266486,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1792694836.2268746,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792694836.2268813,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792694836.226985,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792694852.0538301,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1792694852.0539267,
+        "level": "info",
+        "message": "Pushing fixes to GitHub..."
+      },
+      {
+        "ts": 1792694852.053952,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1792694852.0605543,
+        "level": "info",
+        "message": "Git push: Failed (PAT Push): auth_github_com_url() missing 1 required positional argument: 'token'"
+      },
+      {
+        "ts": 1792694852.0605714,
+        "level": "error",
+        "message": "\u274c Skipping PR creation because the push failed."
+      },
+      {
+        "ts": 1792694852.061934,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ]
+  },
+  "9398e1a9-0a6c-4a04-9812-959629d3e30f": {
+    "status": "FAILED",
+    "result": {
+      "repository": "https://github.com/64rishabh/autocure_test.git",
+      "branch": "",
+      "total_failures": 0,
+      "total_fixes": 0,
+      "iterations_used": 0,
+      "status": "FAILED",
+      "time_taken_seconds": 0.0,
+      "language": "",
+      "test_framework": "",
+      "module_system": "",
+      "fixes": [],
+      "all_fixes": [],
+      "iteration_history": [],
+      "repeated_failures": [],
+      "error": "GitHub token is invalid or expired (401). Check the PAT and try again.",
+      "deployment_url": null,
+      "git_push_status": null,
+      "repo_owner": "64rishabh",
+      "repo_name": "autocure_test",
+      "repo_private": false,
+      "default_branch": "",
+      "pr_url": null,
+      "pr_number": null,
+      "pr_state": null,
+      "pr_title": null,
+      "pr_status": null
+    },
+    "repo_url": "https://github.com/64rishabh/autocure_test.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1792695695.8723426,
+    "logs": [
+      {
+        "ts": 1792695695.8805559,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1792695696.2122867,
+        "level": "info",
+        "message": "Pipeline finished with status: FAILED"
+      }
+    ]
+  },
+  "549bc119-78e1-4a9e-99b4-29ec6a4246a0": {
+    "status": "PARTIAL",
+    "result": {
+      "repository": "https://github.com/64rishabh/autocure_test.git",
+      "branch": "4F6_RISHABH_AI_Fix_9swlb50",
+      "total_failures": 1,
+      "total_fixes": 7,
+      "iterations_used": 4,
+      "status": "PARTIAL",
+      "time_taken_seconds": 160.75,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - Add missing colon to function definition",
+          "explanation": "Added a colon after the function parameters in the 'calculate_area' definition to resolve a SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3",
+          "explanation": "Corrected the indentation of the `return False` statement to be within the `if` block.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - remove .upper() call",
+          "explanation": "Removed the `.upper()` method call as the `user_id` parameter is expected to be an integer, resolving the `AttributeError` when processing an integer ID.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/utils.py line 0 - Ensure process_id returns string",
+          "explanation": "Added the missing `process_id` function to convert the input ID to its string representation, resolving the `TypeError` and `AssertionError`.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean for valid input",
+          "explanation": "Added a return True statement to the validate_age function for cases where the age is not negative, ensuring a boolean is always returned.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/utils.py - Ensure process_id consistently returns string",
+          "explanation": "Changed the string conversion method in 'process_id' to explicitly ensure a string return type, addressing the AssertionError where an integer was returned instead of a string.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/utils.py line 0 - Ensure process_id explicitly returns a string",
+          "explanation": "Changed the process_id function to explicitly cast the ID value to a string using str() to ensure the correct return type.",
+          "status": "Fixed",
+          "iteration": 4
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - Add missing colon to function definition",
+          "explanation": "Added a colon after the function parameters in the 'calculate_area' definition to resolve a SyntaxError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION error in src/validator.py line 3",
+          "explanation": "Corrected the indentation of the `return False` statement to be within the `if` block.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/validator.py line 7 - remove .upper() call",
+          "explanation": "Removed the `.upper()` method call as the `user_id` parameter is expected to be an integer, resolving the `AttributeError` when processing an integer ID.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/utils.py line 0 - Ensure process_id returns string",
+          "explanation": "Added the missing `process_id` function to convert the input ID to its string representation, resolving the `TypeError` and `AssertionError`.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in src/validator.py line 0 - ensure validate_age returns boolean for valid input",
+          "explanation": "Added a return True statement to the validate_age function for cases where the age is not negative, ensuring a boolean is always returned.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/utils.py - Ensure process_id consistently returns string",
+          "explanation": "Changed the string conversion method in 'process_id' to explicitly ensure a string return type, addressing the AssertionError where an integer was returned instead of a string.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in src/utils.py line 0 - Ensure process_id explicitly returns a string",
+          "explanation": "Changed the process_id function to explicitly cast the ID value to a string using str() to ensure the correct return type.",
+          "status": "Fixed",
+          "iteration": 4
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 3,
+          "fix_count": 3,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX",
+            "src/validator.py:INDENTATION",
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 1,
+          "failure_count": 2,
+          "fix_count": 2,
+          "failure_signatures": [
+            "src/utils.py:TYPE_ERROR",
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/utils.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 4,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/utils.py:TYPE_ERROR"
+          ]
+        }
+      ],
+      "repeated_failures": [
+        "src/utils.py:TYPE_ERROR"
+      ],
+      "error": "Healing loop detected oscillation \u2014 same failures recurring: src/utils.py:TYPE_ERROR. Applied 7 fix(es) before stopping.",
+      "deployment_url": null,
+      "git_push_status": "Success (Squashed & Pushed)",
+      "repo_owner": "64rishabh",
+      "repo_name": "autocure_test",
+      "repo_private": false,
+      "default_branch": "main",
+      "pr_url": "https://github.com/64rishabh/autocure_test/pull/1",
+      "pr_number": 1,
+      "pr_state": "open",
+      "pr_title": "[AI-AGENT] Fix bugs for 4F6 / Rishabh",
+      "pr_status": "created"
+    },
+    "repo_url": "https://github.com/64rishabh/autocure_test.git",
+    "team_name": "4F6",
+    "leader_name": "Rishabh",
+    "created_at": 1792696065.848284,
+    "logs": [
+      {
+        "ts": 1792696065.8542595,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1792696066.6806383,
+        "level": "info",
+        "message": "\u2705 GitHub token valid (user: 64rishabh) \u2014 repo public, default branch: main"
+      },
+      {
+        "ts": 1792696066.6813385,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/64rishabh/autocure_test.git"
+      },
+      {
+        "ts": 1792696067.6372263,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1792696067.637238,
+        "level": "info",
+        "message": "Creating branch: 4F6_RISHABH_AI_Fix_9swlb50"
+      },
+      {
+        "ts": 1792696067.6498823,
+        "level": "info",
+        "message": "\u2705 Branch '4F6_RISHABH_AI_Fix_9swlb50' created"
+      },
+      {
+        "ts": 1792696067.6498895,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1792696067.6505167,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1792696067.6505218,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1792696067.6515694,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1792696067.6515749,
+        "level": "info",
+        "message": "Running the repository's test suite (initial pass)..."
+      },
+      {
+        "ts": 1792696073.5112479,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1792696078.3042452,
+        "level": "info",
+        "message": "Found 1 test failure(s)."
+      },
+      {
+        "ts": 1792696078.3042529,
+        "level": "info",
+        "message": "Reviewing source code for bugs (LLM static review)..."
+      },
+      {
+        "ts": 1792696086.1721334,
+        "level": "info",
+        "message": "\ud83d\udd0d LLM review found 3 suspected bug(s)."
+      },
+      {
+        "ts": 1792696086.1721675,
+        "level": "info",
+        "message": "Worklist: 3 bug(s) to fix."
+      },
+      {
+        "ts": 1792696086.1721787,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792696086.1723256,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792696106.9951816,
+        "level": "info",
+        "message": "Applied 3 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1792696106.9955742,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792696106.9955904,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792696106.9958694,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792696123.0321393,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792696133.9168718,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792696145.0400107,
+        "level": "info",
+        "message": "Applied 2 fix(es) this iteration (cumulative: 5)"
+      },
+      {
+        "ts": 1792696145.04025,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792696145.0402603,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792696145.040401,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792696160.4465008,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792696167.2359283,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792696186.291532,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 6)"
+      },
+      {
+        "ts": 1792696186.2916656,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792696186.2916722,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 4/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792696186.2917504,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792696201.6720722,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792696214.8849688,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792696223.4908676,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 7)"
+      },
+      {
+        "ts": 1792696223.490983,
+        "level": "info",
+        "message": "Monitor: OSCILLATING"
+      },
+      {
+        "ts": 1792696223.4909923,
+        "level": "info",
+        "message": "Pushing fixes to GitHub..."
+      },
+      {
+        "ts": 1792696223.4910116,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1792696223.497373,
+        "level": "info",
+        "message": "Pushing cleanup commit to remote..."
+      },
+      {
+        "ts": 1792696225.187311,
+        "level": "info",
+        "message": "Git push: Success (Squashed & Pushed)"
+      },
+      {
+        "ts": 1792696225.1873152,
+        "level": "info",
+        "message": "Creating pull request on GitHub..."
+      },
+      {
+        "ts": 1792696226.6062663,
+        "level": "info",
+        "message": "\u2705 Pull request #1: https://github.com/64rishabh/autocure_test/pull/1"
+      },
+      {
+        "ts": 1792696226.6104121,
+        "level": "info",
+        "message": "Pipeline finished with status: PARTIAL"
+      }
+    ],
+    "live_iteration": {
+      "iteration": 4,
+      "max": 5
+    }
+  },
+  "5310922a-3ee3-4ca1-927c-297e1684d99f": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/64rishabh/autocure_test.git",
+      "branch": "NSN_LAR_AI_Fix_7wyct69",
+      "total_failures": 0,
+      "total_fixes": 4,
+      "iterations_used": 3,
+      "status": "PASSED",
+      "time_taken_seconds": 210.45,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function definition",
+          "explanation": "Added missing colon at end of function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix indentation of return False under if block in validate_age",
+          "explanation": "Indented return False under the if block to resolve the SyntaxError caused by mismatched indentation.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 7 - convert user_id to string before .upper()",
+          "explanation": "Converted user_id to string before calling .upper() to prevent AttributeError when an int is passed.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 0 - ensure validate_age returns truthy value for valid age",
+          "explanation": "Added return True statement so validate_age returns a truthy value when age is non-negative.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function definition",
+          "explanation": "Added missing colon at end of function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix indentation of return False under if block in validate_age",
+          "explanation": "Indented return False under the if block to resolve the SyntaxError caused by mismatched indentation.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 7 - convert user_id to string before .upper()",
+          "explanation": "Converted user_id to string before calling .upper() to prevent AttributeError when an int is passed.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 0 - ensure validate_age returns truthy value for valid age",
+          "explanation": "Added return True statement so validate_age returns a truthy value when age is non-negative.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 3,
+          "fix_count": 3,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX",
+            "src/validator.py:INDENTATION",
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [
+        "src/validator.py:TYPE_ERROR"
+      ],
+      "error": null,
+      "deployment_url": null,
+      "git_push_status": "Success (Squashed & Pushed)",
+      "repo_owner": "64rishabh",
+      "repo_name": "autocure_test",
+      "repo_private": false,
+      "default_branch": "main",
+      "pr_url": "https://github.com/64rishabh/autocure_test/pull/2",
+      "pr_number": 2,
+      "pr_state": "open",
+      "pr_title": "[AI-AGENT] Fix bugs for nsn / lar",
+      "pr_status": "created"
+    },
+    "repo_url": "https://github.com/64rishabh/autocure_test.git",
+    "team_name": "nsn",
+    "leader_name": "lar",
+    "created_at": 1792697583.827405,
+    "logs": [
+      {
+        "ts": 1792697583.8434668,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1792697584.6497393,
+        "level": "info",
+        "message": "\u2705 GitHub token valid (user: 64rishabh) \u2014 repo public, default branch: main"
+      },
+      {
+        "ts": 1792697584.6503959,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/64rishabh/autocure_test.git"
+      },
+      {
+        "ts": 1792697585.6324785,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1792697585.6324866,
+        "level": "info",
+        "message": "Creating branch: NSN_LAR_AI_Fix_7wyct69"
+      },
+      {
+        "ts": 1792697585.6399739,
+        "level": "info",
+        "message": "\u2705 Branch 'NSN_LAR_AI_Fix_7wyct69' created"
+      },
+      {
+        "ts": 1792697585.6399794,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1792697585.6403377,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1792697585.6403406,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1792697585.641265,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1792697585.641268,
+        "level": "info",
+        "message": "Running the repository's test suite (initial pass)..."
+      },
+      {
+        "ts": 1792697591.9141507,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1792697619.7896478,
+        "level": "info",
+        "message": "Found 1 test failure(s)."
+      },
+      {
+        "ts": 1792697619.7896502,
+        "level": "info",
+        "message": "Reviewing source code for bugs (LLM static review)..."
+      },
+      {
+        "ts": 1792697661.7760794,
+        "level": "info",
+        "message": "\ud83d\udd0d LLM review found 3 suspected bug(s)."
+      },
+      {
+        "ts": 1792697661.7760906,
+        "level": "info",
+        "message": "Worklist: 3 bug(s) to fix."
+      },
+      {
+        "ts": 1792697661.7760947,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792697661.776165,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792697705.6110528,
+        "level": "info",
+        "message": "Applied 3 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1792697705.6111724,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792697705.6111774,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792697705.611241,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792697719.0447948,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792697760.9604897,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792697777.9655893,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1792697777.9656677,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792697777.9656718,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792697777.965698,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792697791.036999,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1792697791.037127,
+        "level": "info",
+        "message": "Pushing fixes to GitHub..."
+      },
+      {
+        "ts": 1792697791.0371633,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1792697791.0424364,
+        "level": "info",
+        "message": "Pushing cleanup commit to remote..."
+      },
+      {
+        "ts": 1792697792.776007,
+        "level": "info",
+        "message": "Git push: Success (Squashed & Pushed)"
+      },
+      {
+        "ts": 1792697792.7760115,
+        "level": "info",
+        "message": "Creating pull request on GitHub..."
+      },
+      {
+        "ts": 1792697794.296655,
+        "level": "info",
+        "message": "\u2705 Pull request #2: https://github.com/64rishabh/autocure_test/pull/2"
+      },
+      {
+        "ts": 1792697794.2985973,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ],
+    "live_iteration": {
+      "iteration": 3,
+      "max": 5
+    }
+  },
+  "d98e8243-3132-43bc-b27a-5c8ba4e72a9a": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/64rishabh/autocure_test.git",
+      "branch": "COSMOS_RISHABH_AI_Fix_gc094od",
+      "total_failures": 0,
+      "total_fixes": 6,
+      "iterations_used": 5,
+      "status": "PASSED",
+      "time_taken_seconds": 628.77,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function definition",
+          "explanation": "Added missing colon after function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION in validator.py line 3 - indent return False under if block",
+          "explanation": "Indented return False under the if age < 0 block so it executes only when age is negative.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 7 - convert user_id to string before .upper()",
+          "explanation": "Converted user_id to string with str() before calling .upper() to prevent AttributeError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "STRUCTURAL",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function definition",
+          "explanation": "Added missing colon at end of function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "STRUCTURAL",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix STRUCTURAL error in validator.py line 0 - define process_id export",
+          "explanation": "Moved process_id to module level so it can be imported from src.validator.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in validator.py - add return True for valid age",
+          "explanation": "Added return True after the age validation check so that validate_age(25) returns a truthy boolean instead of None.",
+          "status": "Fixed",
+          "iteration": 4
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function definition",
+          "explanation": "Added missing colon after function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix INDENTATION in validator.py line 3 - indent return False under if block",
+          "explanation": "Indented return False under the if age < 0 block so it executes only when age is negative.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 7 - convert user_id to string before .upper()",
+          "explanation": "Converted user_id to string with str() before calling .upper() to prevent AttributeError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/utils.py",
+          "bug_type": "STRUCTURAL",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function definition",
+          "explanation": "Added missing colon at end of function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 2
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "STRUCTURAL",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix STRUCTURAL error in validator.py line 0 - define process_id export",
+          "explanation": "Moved process_id to module level so it can be imported from src.validator.",
+          "status": "Fixed",
+          "iteration": 3
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "LOGIC",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix LOGIC error in validator.py - add return True for valid age",
+          "explanation": "Added return True after the age validation check so that validate_age(25) returns a truthy boolean instead of None.",
+          "status": "Fixed",
+          "iteration": 4
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 3,
+          "fix_count": 3,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX",
+            "src/validator.py:INDENTATION",
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/utils.py:STRUCTURAL"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 2,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:STRUCTURAL"
+          ]
+        },
+        {
+          "iteration": 4,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:LOGIC"
+          ]
+        },
+        {
+          "iteration": 5,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [],
+      "error": null,
+      "deployment_url": null,
+      "git_push_status": "Success (Squashed & Pushed)",
+      "repo_owner": "64rishabh",
+      "repo_name": "autocure_test",
+      "repo_private": false,
+      "default_branch": "main",
+      "pr_url": "https://github.com/64rishabh/autocure_test/pull/3",
+      "pr_number": 3,
+      "pr_state": "open",
+      "pr_title": "[AI-AGENT] Fix bugs for cosmos / RISHABH",
+      "pr_status": "created"
+    },
+    "repo_url": "https://github.com/64rishabh/autocure_test.git",
+    "team_name": "cosmos",
+    "leader_name": "RISHABH",
+    "created_at": 1792698616.795008,
+    "logs": [
+      {
+        "ts": 1792698616.7991774,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1792698617.6631453,
+        "level": "info",
+        "message": "\u2705 GitHub token valid (user: 64rishabh) \u2014 repo public, default branch: main"
+      },
+      {
+        "ts": 1792698617.6633706,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/64rishabh/autocure_test.git"
+      },
+      {
+        "ts": 1792698618.552379,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1792698618.5523856,
+        "level": "info",
+        "message": "Creating branch: COSMOS_RISHABH_AI_Fix_gc094od"
+      },
+      {
+        "ts": 1792698618.5555413,
+        "level": "info",
+        "message": "\u2705 Branch 'COSMOS_RISHABH_AI_Fix_gc094od' created"
+      },
+      {
+        "ts": 1792698618.555544,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1792698618.5556667,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1792698618.5556676,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1792698618.5559313,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1792698618.555933,
+        "level": "info",
+        "message": "Running the repository's test suite (initial pass)..."
+      },
+      {
+        "ts": 1792698623.3659399,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1792698655.8777184,
+        "level": "info",
+        "message": "Found 1 test failure(s)."
+      },
+      {
+        "ts": 1792698655.8777206,
+        "level": "info",
+        "message": "Reviewing source code for bugs (LLM static review)..."
+      },
+      {
+        "ts": 1792698706.9903908,
+        "level": "info",
+        "message": "\ud83d\udd0d LLM review found 3 suspected bug(s)."
+      },
+      {
+        "ts": 1792698706.9903998,
+        "level": "info",
+        "message": "Worklist: 3 bug(s) to fix."
+      },
+      {
+        "ts": 1792698706.9904032,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792698706.9904442,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792698841.892871,
+        "level": "info",
+        "message": "Applied 3 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1792698841.8929608,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792698841.8929687,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792698841.892997,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792698855.09014,
+        "level": "info",
+        "message": "Tests still failing (exit code 2). Classifying..."
+      },
+      {
+        "ts": 1792698931.9594147,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792699083.2411115,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1792699083.2411835,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792699083.2411873,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792699083.2412164,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792699096.930682,
+        "level": "info",
+        "message": "Tests still failing (exit code 2). Classifying..."
+      },
+      {
+        "ts": 1792699146.9417033,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792699172.5314078,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 5)"
+      },
+      {
+        "ts": 1792699172.5314906,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792699172.5314949,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 4/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792699172.5315247,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792699176.6669433,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792699218.6541555,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792699237.790717,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 6)"
+      },
+      {
+        "ts": 1792699237.7907917,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792699237.790795,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 5/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792699237.7908232,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792699242.0961542,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1792699242.0962617,
+        "level": "info",
+        "message": "Pushing fixes to GitHub..."
+      },
+      {
+        "ts": 1792699242.0962827,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1792699242.1025684,
+        "level": "info",
+        "message": "Pushing cleanup commit to remote..."
+      },
+      {
+        "ts": 1792699243.9365873,
+        "level": "info",
+        "message": "Git push: Success (Squashed & Pushed)"
+      },
+      {
+        "ts": 1792699243.9365916,
+        "level": "info",
+        "message": "Creating pull request on GitHub..."
+      },
+      {
+        "ts": 1792699245.5710273,
+        "level": "info",
+        "message": "\u2705 Pull request #3: https://github.com/64rishabh/autocure_test/pull/3"
+      },
+      {
+        "ts": 1792699245.5734816,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ],
+    "live_iteration": {
+      "iteration": 5,
+      "max": 5
+    }
+  },
+  "bc52b2e8-cf51-4a2b-bd5b-9fcd4afe2705": {
+    "status": "PASSED",
+    "result": {
+      "repository": "https://github.com/64rishabh/autocure_test.git",
+      "branch": "S26ET26_RISHABH_AI_Fix_xkr2bnm",
+      "total_failures": 0,
+      "total_fixes": 4,
+      "iterations_used": 3,
+      "status": "PASSED",
+      "time_taken_seconds": 412.04,
+      "language": "python",
+      "test_framework": "pytest",
+      "module_system": "",
+      "fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function parameter",
+          "explanation": "Added missing colon at end of function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix indentation of return statement in validate_age function",
+          "explanation": "Indented return False under the if age < 0 block to resolve IndentationError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 7 - convert user_id to string before .upper()",
+          "explanation": "Converted user_id to string before calling .upper() to prevent AttributeError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py - ensure validate_age returns boolean for valid ages",
+          "explanation": "Added return True statement so validate_age returns a truthy boolean for non-negative ages.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "all_fixes": [
+        {
+          "file": "src/utils.py",
+          "bug_type": "SYNTAX",
+          "line": 4,
+          "commit_message": "[AI-AGENT] Fix SYNTAX error in src/utils.py line 4 - add missing colon after function parameter",
+          "explanation": "Added missing colon at end of function definition on line 4.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "INDENTATION",
+          "line": 3,
+          "commit_message": "[AI-AGENT] Fix indentation of return statement in validate_age function",
+          "explanation": "Indented return False under the if age < 0 block to resolve IndentationError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 7,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py line 7 - convert user_id to string before .upper()",
+          "explanation": "Converted user_id to string before calling .upper() to prevent AttributeError.",
+          "status": "Fixed",
+          "iteration": 1
+        },
+        {
+          "file": "src/validator.py",
+          "bug_type": "TYPE_ERROR",
+          "line": 0,
+          "commit_message": "[AI-AGENT] Fix TYPE_ERROR in validator.py - ensure validate_age returns boolean for valid ages",
+          "explanation": "Added return True statement so validate_age returns a truthy boolean for non-negative ages.",
+          "status": "Fixed",
+          "iteration": 2
+        }
+      ],
+      "iteration_history": [
+        {
+          "iteration": 1,
+          "exit_code": 2,
+          "failure_count": 3,
+          "fix_count": 3,
+          "failure_signatures": [
+            "src/utils.py:SYNTAX",
+            "src/validator.py:INDENTATION",
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 2,
+          "exit_code": 1,
+          "failure_count": 1,
+          "fix_count": 1,
+          "failure_signatures": [
+            "src/validator.py:TYPE_ERROR"
+          ]
+        },
+        {
+          "iteration": 3,
+          "exit_code": 0,
+          "failure_count": 0,
+          "fix_count": 0,
+          "failure_signatures": []
+        }
+      ],
+      "repeated_failures": [
+        "src/validator.py:TYPE_ERROR"
+      ],
+      "error": null,
+      "deployment_url": null,
+      "git_push_status": "Success (Squashed & Pushed)",
+      "repo_owner": "64rishabh",
+      "repo_name": "autocure_test",
+      "repo_private": false,
+      "default_branch": "main",
+      "pr_url": "https://github.com/64rishabh/autocure_test/pull/4",
+      "pr_number": 4,
+      "pr_state": "open",
+      "pr_title": "[AI-AGENT] Fix bugs for S26-ET-26 / Rishabh",
+      "pr_status": "created"
+    },
+    "repo_url": "https://github.com/64rishabh/autocure_test.git",
+    "team_name": "S26-ET-26",
+    "leader_name": "Rishabh",
+    "created_at": 1792822331.6297193,
+    "logs": [
+      {
+        "ts": 1792822331.6339922,
+        "level": "info",
+        "message": "Agent started \u2014 initializing pipeline..."
+      },
+      {
+        "ts": 1792822332.644097,
+        "level": "info",
+        "message": "\u2705 GitHub token valid (user: 64rishabh) \u2014 repo public, default branch: main"
+      },
+      {
+        "ts": 1792822332.644288,
+        "level": "info",
+        "message": "Cloning repository: https://github.com/64rishabh/autocure_test.git"
+      },
+      {
+        "ts": 1792822334.178941,
+        "level": "info",
+        "message": "\u2705 Repository cloned successfully"
+      },
+      {
+        "ts": 1792822334.1789458,
+        "level": "info",
+        "message": "Creating branch: S26ET26_RISHABH_AI_Fix_xkr2bnm"
+      },
+      {
+        "ts": 1792822334.182685,
+        "level": "info",
+        "message": "\u2705 Branch 'S26ET26_RISHABH_AI_Fix_xkr2bnm' created"
+      },
+      {
+        "ts": 1792822334.1826878,
+        "level": "info",
+        "message": "Analyzing repository structure (language, framework, test files)..."
+      },
+      {
+        "ts": 1792822334.1828902,
+        "level": "info",
+        "message": "\u2705 Detected: language=python, framework=pytest, module=N/A"
+      },
+      {
+        "ts": 1792822334.1828916,
+        "level": "info",
+        "message": "Checking for existing test files..."
+      },
+      {
+        "ts": 1792822334.1832826,
+        "level": "info",
+        "message": "\u2705 Test files found"
+      },
+      {
+        "ts": 1792822334.183284,
+        "level": "info",
+        "message": "Running the repository's test suite (initial pass)..."
+      },
+      {
+        "ts": 1792822361.0016425,
+        "level": "info",
+        "message": "Tests failed (exit code 2). Classifying failures..."
+      },
+      {
+        "ts": 1792822410.6962826,
+        "level": "info",
+        "message": "Found 1 test failure(s)."
+      },
+      {
+        "ts": 1792822410.6962852,
+        "level": "info",
+        "message": "Reviewing source code for bugs (LLM static review)..."
+      },
+      {
+        "ts": 1792822437.60779,
+        "level": "info",
+        "message": "\ud83d\udd0d LLM review found 3 suspected bug(s)."
+      },
+      {
+        "ts": 1792822437.6077993,
+        "level": "info",
+        "message": "Worklist: 3 bug(s) to fix."
+      },
+      {
+        "ts": 1792822437.6078024,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 1/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792822437.6078417,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792822534.787472,
+        "level": "info",
+        "message": "Applied 3 fix(es) this iteration (cumulative: 3)"
+      },
+      {
+        "ts": 1792822534.7876327,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792822534.7876377,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 2/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792822534.787678,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792822553.5517302,
+        "level": "info",
+        "message": "Tests still failing (exit code 1). Classifying..."
+      },
+      {
+        "ts": 1792822585.26681,
+        "level": "info",
+        "message": "Generating and applying fixes..."
+      },
+      {
+        "ts": 1792822668.4234807,
+        "level": "info",
+        "message": "Applied 1 fix(es) this iteration (cumulative: 4)"
+      },
+      {
+        "ts": 1792822668.423594,
+        "level": "info",
+        "message": "Monitor: CONTINUE"
+      },
+      {
+        "ts": 1792822668.423599,
+        "level": "info",
+        "message": "\u2501\u2501\u2501 Iteration 3/5 \u2501\u2501\u2501"
+      },
+      {
+        "ts": 1792822668.4236617,
+        "level": "info",
+        "message": "Re-running tests to verify previous fixes..."
+      },
+      {
+        "ts": 1792822739.8770914,
+        "level": "info",
+        "message": "\u2705 All tests passed!"
+      },
+      {
+        "ts": 1792822739.877175,
+        "level": "info",
+        "message": "Pushing fixes to GitHub..."
+      },
+      {
+        "ts": 1792822739.8771958,
+        "level": "info",
+        "message": "Formatting single squash commit..."
+      },
+      {
+        "ts": 1792822739.8828585,
+        "level": "info",
+        "message": "Pushing cleanup commit to remote..."
+      },
+      {
+        "ts": 1792822742.1587777,
+        "level": "info",
+        "message": "Git push: Success (Squashed & Pushed)"
+      },
+      {
+        "ts": 1792822742.15878,
+        "level": "info",
+        "message": "Creating pull request on GitHub..."
+      },
+      {
+        "ts": 1792822743.6780932,
+        "level": "info",
+        "message": "\u2705 Pull request #4: https://github.com/64rishabh/autocure_test/pull/4"
+      },
+      {
+        "ts": 1792822743.6794374,
+        "level": "info",
+        "message": "Pipeline finished with status: PASSED"
+      }
+    ],
+    "live_iteration": {
+      "iteration": 3,
+      "max": 5
+    }
+  }
+}
